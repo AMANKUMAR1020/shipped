@@ -1,0 +1,21 @@
+.song-title{
+    font-size: 22px;
+    color: #0b1010ab;
+    font-weight: bold;
+}
+.song-artiste {
+    font-size: 18px;
+    padding-bottom: -50px;
+    color: #888585;
+    font-weight: bold;
+}
+.isplaying{
+    position: relative;
+    bottom: 149px;
+    background: none;
+    color: #839d9bc7;
+    border: none;
+}
+.isplaying:hover{
+    cursor: pointer;
+}
